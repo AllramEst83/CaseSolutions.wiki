@@ -7,3 +7,14 @@ This is the order they should be started(can be configured in solution propertie
 * Aerende.Service.API
 * Gateway.API
 
+
+This solution uses these class libraries:
+
+* HttpClientService
+* StatusCodeResponseService
+* ResponseModels
+* APIResponseMessageWrapper
+* APIErrorHandling
+* CaseSolutionsTokenValidationParameters
+
+All libraries can be found here on my github.
