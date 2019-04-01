@@ -8,7 +8,7 @@ This is the order they should be started(can be configured in solution propertie
 * Gateway.API
 
 
-This solution uses these class libraries:
+This solution uses these class libraries and must be cloned at rebuilt locally:
 
 * HttpClientService
 * StatusCodeResponseService
