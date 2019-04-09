@@ -1,4 +1,4 @@
-### How to migrate the the database.
+### How to migrate the the databases.
 
 1. Open a CLI window or PowerShell in the `CaseSolutions/Database.Service.API` root
 2. Enter this command in the window `dotnet ef database update --context AerendeContext`. The other contexts will be auto generated because the AerendeContext depends on the other contexts (InvoiceContext & TypeOfContext).
